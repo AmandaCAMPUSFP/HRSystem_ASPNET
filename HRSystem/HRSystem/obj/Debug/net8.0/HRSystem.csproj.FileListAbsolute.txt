@@ -1,0 +1,14 @@
+C:\Users\afuen\source\repos\HRSystem\HRSystem\bin\Debug\net8.0\HRSystem.exe
+C:\Users\afuen\source\repos\HRSystem\HRSystem\bin\Debug\net8.0\HRSystem.deps.json
+C:\Users\afuen\source\repos\HRSystem\HRSystem\bin\Debug\net8.0\HRSystem.runtimeconfig.json
+C:\Users\afuen\source\repos\HRSystem\HRSystem\bin\Debug\net8.0\HRSystem.dll
+C:\Users\afuen\source\repos\HRSystem\HRSystem\bin\Debug\net8.0\HRSystem.pdb
+C:\Users\afuen\source\repos\HRSystem\HRSystem\obj\Debug\net8.0\HRSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\afuen\source\repos\HRSystem\HRSystem\obj\Debug\net8.0\HRSystem.AssemblyInfoInputs.cache
+C:\Users\afuen\source\repos\HRSystem\HRSystem\obj\Debug\net8.0\HRSystem.AssemblyInfo.cs
+C:\Users\afuen\source\repos\HRSystem\HRSystem\obj\Debug\net8.0\HRSystem.csproj.CoreCompileInputs.cache
+C:\Users\afuen\source\repos\HRSystem\HRSystem\obj\Debug\net8.0\HRSystem.dll
+C:\Users\afuen\source\repos\HRSystem\HRSystem\obj\Debug\net8.0\refint\HRSystem.dll
+C:\Users\afuen\source\repos\HRSystem\HRSystem\obj\Debug\net8.0\HRSystem.pdb
+C:\Users\afuen\source\repos\HRSystem\HRSystem\obj\Debug\net8.0\HRSystem.genruntimeconfig.cache
+C:\Users\afuen\source\repos\HRSystem\HRSystem\obj\Debug\net8.0\ref\HRSystem.dll
